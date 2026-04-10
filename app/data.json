@@ -1,0 +1,17 @@
+[
+  {
+    "name": "John Doe",
+    "email": "john@example.com",
+    "photo_url": "https://i.pravatar.cc/150?img=1"
+  },
+  {
+    "name": "Jane Smith",
+    "email": "jane@example.com",
+    "photo_url": "https://i.pravatar.cc/150?img=2"
+  },
+  {
+    "name": "Michael Lee",
+    "email": "michael@example.com",
+    "photo_url": "https://i.pravatar.cc/150?img=3"
+  }
+]
